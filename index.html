@@ -1,111 +1,398 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore Mount Rinjani with L.A Rinjani, your local trekking team in Lombok, Indonesia. Discover guided summit, crater lake and multi-day trekking experiences.">
-  <meta name="theme-color" content="#183d32">
-  <title>L.A Rinjani | Trek Mount Rinjani with Local Experts</title>
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Discover Mount Rinjani with L.A Rinjani. Explore private treks, shared group departures and authentic local trekking experiences in Lombok, Indonesia.">
+
+  <title>L.A Rinjani | Discover Mount Rinjani</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <a class="brand" href="index.html" aria-label="L.A Rinjani home">
-      <span class="brand-mark">LA</span>
-      <span class="brand-name">L.A <b>RINJANI</b><small>LOCAL TREKKING EXPERIENCE</small></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" aria-label="Main navigation">
-      <a href="#experiences">Trekking</a>
-      <a href="#why-us">Why us</a>
-      <a href="#about">Our story</a>
-      <a href="#faq">FAQ</a>
-      <a class="nav-cta" href="#contact">Plan your trek <span>↗</span></a>
-    </nav>
-  </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero-shade"></div>
-      <div class="hero-content">
-        <p class="eyebrow light">LOMBOK · INDONESIA · 3,726 M</p>
-        <h1>Find your way<br><em>above the clouds.</em></h1>
-        <p class="hero-copy">Experience the wild beauty of Mount Rinjani with the local people who call this mountain home.</p>
-        <div class="hero-actions">
-          <a class="button button-light" href="#experiences">Explore treks <span>↘</span></a>
-          <a class="text-link light-link" href="#about">Meet your local team <span>↗</span></a>
+<body>
+
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="L.A Rinjani home">
+    <span class="brand-mark">LA</span>
+    <span class="brand-name">
+      L.A <b>RINJANI</b>
+      <small>LOCAL TREKKING EXPERIENCE</small>
+    </span>
+  </a>
+
+  <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
+    ☰
+  </button>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#experiences" data-en="Our Treks" data-id="Pendakian">Our Treks</a>
+    <a href="#about" data-en="Our Story" data-id="Tentang Kami">Our Story</a>
+    <a href="#gallery" data-en="Gallery" data-id="Galeri">Gallery</a>
+    <a href="#faq" data-en="FAQ" data-id="FAQ">FAQ</a>
+
+    <div class="language-switch">
+      <button type="button" class="language-button active" data-language="en">EN</button>
+      <span>|</span>
+      <button type="button" class="language-button" data-language="id">ID</button>
+    </div>
+
+    <a class="nav-cta" href="#contact" data-en="Plan Your Trek ↗" data-id="Rencanakan Pendakian ↗">
+      Plan Your Trek ↗
+    </a>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+
+  <section class="hero" id="home">
+    <div class="hero-shade"></div>
+
+    <div class="hero-content">
+      <p class="eyebrow light" data-en="LOMBOK · INDONESIA · 3,726 M" data-id="LOMBOK · INDONESIA · 3.726 M">
+        LOMBOK · INDONESIA · 3,726 M
+      </p>
+
+      <h1 data-en="Find your way above the clouds." data-id="Temukan perjalananmu di atas awan.">
+        Find your way<br><em>above the clouds.</em>
+      </h1>
+
+      <p class="hero-copy" data-en="Discover the extraordinary beauty of Mount Rinjani with the local people who call this mountain home." data-id="Jelajahi keindahan luar biasa Gunung Rinjani bersama masyarakat lokal yang menjadikan gunung ini sebagai rumah.">
+        Discover the extraordinary beauty of Mount Rinjani with the local people who call this mountain home.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-light" href="#experiences" data-en="Explore Our Treks ↘" data-id="Jelajahi Pendakian ↘">
+          Explore Our Treks ↘
+        </a>
+
+        <a class="text-link light-link" href="#about" data-en="Discover Our Story ↗" data-id="Kenali Kami ↗">
+          Discover Our Story ↗
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-note">
+      <span class="note-line"></span>
+      <span data-en="AN AUTHENTIC RINJANI EXPERIENCE" data-id="PENGALAMAN RINJANI YANG AUTENTIK">
+        AN AUTHENTIC RINJANI EXPERIENCE
+      </span>
+    </div>
+
+    <a class="scroll-cue" href="#intro">SCROLL TO EXPLORE ↓</a>
+  </section>
+
+  <!-- INTRODUCTION -->
+
+  <section class="intro section" id="intro">
+    <div class="intro-kicker">
+      <span>01</span>
+      <span data-en="THE MOUNTAIN IS CALLING" data-id="GUNUNG MEMANGGIL">
+        THE MOUNTAIN IS CALLING
+      </span>
+    </div>
+
+    <div class="intro-main">
+      <p class="eyebrow" data-en="MORE THAN A SUMMIT" data-id="LEBIH DARI SEKADAR PUNCAK">
+        MORE THAN A SUMMIT
+      </p>
+
+      <h2 data-en="A journey through the heart of Lombok." data-id="Perjalanan menyusuri jantung Lombok.">
+        A journey through<br>the heart of <em>Lombok.</em>
+      </h2>
+
+      <p class="lead" data-en="From sunrise above the clouds to the peaceful waters of Segara Anak, Mount Rinjani offers an unforgettable adventure. Experience the mountain with a local team that knows it best." data-id="Dari matahari terbit di atas awan hingga ketenangan Danau Segara Anak, Gunung Rinjani menawarkan petualangan yang tak terlupakan. Jelajahi gunung bersama tim lokal yang paling mengenalnya.">
+        From sunrise above the clouds to the peaceful waters of Segara Anak, Mount Rinjani offers an unforgettable adventure. Experience the mountain with a local team that knows it best.
+      </p>
+
+      <a class="underlined-link" href="#experiences" data-en="Discover Our Trekking Experiences ↗" data-id="Temukan Pengalaman Pendakian Kami ↗">
+        Discover Our Trekking Experiences ↗
+      </a>
+    </div>
+
+    <div class="intro-stat">
+      <strong>3,726<span>m</span></strong>
+      <span>MOUNT RINJANI<br>LOMBOK, INDONESIA</span>
+    </div>
+  </section>
+
+  <!-- TREKKING EXPERIENCES -->
+
+  <section class="experiences section" id="experiences">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow" data-en="CHOOSE YOUR ADVENTURE" data-id="PILIH PETUALANGANMU">
+          CHOOSE YOUR ADVENTURE
+        </p>
+
+        <h2 data-en="Find your trail." data-id="Temukan jalurmu.">
+          Find your <em>trail.</em>
+        </h2>
+      </div>
+
+      <p data-en="Whether you're chasing the summit or exploring the crater lake, discover a trekking experience that feels right for you." data-id="Baik mengejar puncak maupun menjelajahi danau kawah, temukan pengalaman pendakian yang sesuai untukmu.">
+        Whether you're chasing the summit or exploring the crater lake, discover a trekking experience that feels right for you.
+      </p>
+    </div>
+
+    <div class="package-grid">
+
+      <article class="package-card">
+        <div class="package-image summit-image">
+          <span class="image-tag">FOR SUMMIT SEEKERS</span>
+        </div>
+
+        <div class="package-body">
+          <p class="card-meta">SEMBALUN · SUMMIT ROUTE</p>
+          <h3>Summit Adventure</h3>
+
+          <p data-en="A challenging climb rewarded with breathtaking sunrise views from the summit of Mount Rinjani." data-id="Pendakian menantang dengan hadiah pemandangan matahari terbit yang menakjubkan dari puncak Gunung Rinjani.">
+            A challenging climb rewarded with breathtaking sunrise views from the summit of Mount Rinjani.
+          </p>
+
+          <a href="#contact" class="card-link" data-en="Explore This Trek ↗" data-id="Jelajahi Pendakian Ini ↗">
+            Explore This Trek ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="package-card">
+        <div class="package-image lake-image">
+          <span class="image-tag">FOR NATURE LOVERS</span>
+        </div>
+
+        <div class="package-body">
+          <p class="card-meta">CRATER LAKE · SEGARA ANAK</p>
+          <h3>Lake & Mountain Trail</h3>
+
+          <p data-en="Discover dramatic volcanic landscapes and the remarkable beauty of Segara Anak crater lake." data-id="Jelajahi lanskap vulkanik yang dramatis dan keindahan Danau Segara Anak.">
+            Discover dramatic volcanic landscapes and the remarkable beauty of Segara Anak crater lake.
+          </p>
+
+          <a href="#contact" class="card-link" data-en="Explore This Trek ↗" data-id="Jelajahi Pendakian Ini ↗">
+            Explore This Trek ↗
+          </a>
+        </div>
+      </article>
+
+      <article class="package-card">
+        <div class="package-image fulltrail-image">
+          <span class="image-tag">FOR THE FULL EXPERIENCE</span>
+        </div>
+
+        <div class="package-body">
+          <p class="card-meta">SEMBALUN · SENARU</p>
+          <h3>Full Rinjani Traverse</h3>
+
+          <p data-en="Take more time to experience the mountain's changing landscapes on an unforgettable multi-day journey." data-id="Luangkan lebih banyak waktu menikmati perubahan lanskap gunung dalam perjalanan beberapa hari yang tak terlupakan.">
+            Take more time to experience the mountain's changing landscapes on an unforgettable multi-day journey.
+          </p>
+
+          <a href="#contact" class="card-link" data-en="Explore This Trek ↗" data-id="Jelajahi Pendakian Ini ↗">
+            Explore This Trek ↗
+          </a>
+        </div>
+      </article>
+
+    </div>
+
+    <p class="package-disclaimer" data-en="Routes, trek durations and availability depend on the season and national park regulations. Contact our team for current options." data-id="Jalur, durasi pendakian, dan ketersediaan bergantung pada musim dan peraturan taman nasional. Hubungi tim kami untuk informasi terbaru.">
+      Routes, trek durations and availability depend on the season and national park regulations. Contact our team for current options.
+    </p>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+
+  <section class="why section" id="why-us">
+    <div class="why-photo" role="img" aria-label="Mount Rinjani trekking landscape"></div>
+
+    <div class="why-content">
+      <p class="eyebrow light" data-en="THE LOCAL DIFFERENCE" data-id="KEUNGGULAN TIM LOKAL">
+        THE LOCAL DIFFERENCE
+      </p>
+
+      <h2 data-en="Good people. Great mountains." data-id="Orang-orang hebat. Gunung yang luar biasa.">
+        Good people.<br><em>Great mountains.</em>
+      </h2>
+
+      <p data-en="Rinjani is more than a destination. It's part of our home. Our local team is here to help you experience the mountain with genuine hospitality and respect for the environment." data-id="Rinjani lebih dari sekadar destinasi. Gunung ini adalah bagian dari rumah kami. Tim lokal kami siap membantu Anda menikmati gunung dengan keramahan dan kepedulian terhadap lingkungan.">
+        Rinjani is more than a destination. It's part of our home. Our local team is here to help you experience the mountain with genuine hospitality and respect for the environment.
+      </p>
+
+      <div class="why-points">
+        <div>
+          <b>01</b>
+          <span>
+            <strong>Local Knowledge</strong>
+            <small>Guides who know the trails, terrain and mountain conditions.</small>
+          </span>
+        </div>
+
+        <div>
+          <b>02</b>
+          <span>
+            <strong>Personal Hospitality</strong>
+            <small>A friendly local team focused on your experience.</small>
+          </span>
+        </div>
+
+        <div>
+          <b>03</b>
+          <span>
+            <strong>Respect for Rinjani</strong>
+            <small>Travel responsibly and help care for this remarkable landscape.</small>
+          </span>
         </div>
       </div>
-      <div class="hero-note"><span class="note-line"></span><span>AN AUTHENTIC RINJANI EXPERIENCE</span></div>
-      <a class="scroll-cue" href="#intro">SCROLL TO EXPLORE ↓</a>
-    </section>
 
-    <section class="intro section" id="intro">
-      <div class="intro-kicker"><span>01</span> THE MOUNTAIN IS CALLING</div>
-      <div class="intro-main">
-        <p class="eyebrow">MORE THAN A SUMMIT</p>
-        <h2>A journey through<br>the heart of <em>Lombok.</em></h2>
-        <p class="lead">From sunrise above the clouds to the still waters of Segara Anak, Mount Rinjani is an unforgettable adventure. Travel thoughtfully, take in every moment, and discover the mountain with a team that knows it best.</p>
-        <a class="underlined-link" href="#experiences">Discover the trekking experiences <span>↗</span></a>
+      <a class="underlined-link light-link" href="#about" data-en="Get to Know Our Team ↗" data-id="Kenali Tim Kami ↗">
+        Get to Know Our Team ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="story section" id="about">
+    <div class="story-label">
+      <p class="eyebrow" data-en="A LOCAL STORY" data-id="CERITA LOKAL">
+        A LOCAL STORY
+      </p>
+      <span>FROM LOMBOK, WITH HEART.</span>
+    </div>
+
+    <div class="story-content">
+      <h2 data-en="Let the mountain bring us together." data-id="Biarkan gunung menyatukan kita.">
+        Let the mountain<br>bring us <em>together.</em>
+      </h2>
+
+      <p class="lead" data-en="Behind every trek is a team of local people who make the journey possible. We share our home, our experience and our love for Rinjani with every guest." data-id="Di balik setiap pendakian terdapat tim masyarakat lokal yang mewujudkan perjalanan ini. Kami berbagi rumah, pengalaman, dan kecintaan kami terhadap Rinjani dengan setiap tamu.">
+        Behind every trek is a team of local people who make the journey possible. We share our home, our experience and our love for Rinjani with every guest.
+      </p>
+
+      <p data-en="Come as a traveller. Leave with memories, new perspectives and a deeper connection to Lombok." data-id="Datanglah sebagai seorang wisatawan. Pulanglah dengan kenangan, perspektif baru, dan hubungan yang lebih dekat dengan Lombok.">
+        Come as a traveller. Leave with memories, new perspectives and a deeper connection to Lombok.
+      </p>
+
+      <a class="underlined-link" href="#contact" data-en="Say Hello to Our Team ↗" data-id="Hubungi Tim Kami ↗">
+        Say Hello to Our Team ↗
+      </a>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+
+  <section class="gallery section" id="gallery">
+    <div class="section-heading">
+      <div>
+        <p class="eyebrow" data-en="MOMENTS ON THE MOUNTAIN" data-id="MOMEN DI GUNUNG">
+          MOMENTS ON THE MOUNTAIN
+        </p>
+
+        <h2 data-en="The beauty of Rinjani." data-id="Keindahan Rinjani.">
+          The beauty of <em>Rinjani.</em>
+        </h2>
       </div>
-      <div class="intro-stat"><strong>3,726<span>m</span></strong><span>THE HEIGHT OF<br>MOUNT RINJANI</span></div>
-    </section>
 
-    <section class="experiences section" id="experiences">
-      <div class="section-heading">
-        <div><p class="eyebrow">CHOOSE YOUR ADVENTURE</p><h2>Find your <em>trail.</em></h2></div>
-        <p>Whether you're chasing the summit or taking the scenic route, let's find the trek that feels right for you.</p>
-      </div>
-      <div class="package-grid">
-        <article class="package-card">
-          <div class="package-image summit-image"><span class="image-tag">FOR SUMMIT SEEKERS</span></div>
-          <div class="package-body"><p class="card-meta">SEMBALUN · SUMMIT ROUTE</p><h3>Summit Adventure</h3><p>A challenging climb rewarded with a spectacular sunrise from the top of Rinjani.</p><a href="#contact" class="card-link">Explore this trek <span>↗</span></a></div>
-        </article>
-        <article class="package-card">
-          <div class="package-image lake-image"><span class="image-tag">FOR NATURE LOVERS</span></div>
-          <div class="package-body"><p class="card-meta">CRATER LAKE · SEGARA ANAK</p><h3>Lake & Mountain Trail</h3><p>Discover the dramatic crater, volcanic landscapes and the beautiful Segara Anak lake.</p><a href="#contact" class="card-link">Explore this trek <span>↗</span></a></div>
-        </article>
-        <article class="package-card">
-          <div class="package-image fulltrail-image"><span class="image-tag">FOR THE FULL EXPERIENCE</span></div>
-          <div class="package-body"><p class="card-meta">SEMBALUN · SENARU</p><h3>Full Rinjani Traverse</h3><p>Take more time to experience the mountain's changing landscapes on a multi-day journey.</p><a href="#contact" class="card-link">Explore this trek <span>↗</span></a></div>
-        </article>
-      </div>
-      <p class="package-disclaimer">Trek durations, routes and availability vary by season and park regulations. Contact our team for current options.</p>
-    </section>
+      <p data-en="Every trail tells a story. Every sunrise becomes a memory." data-id="Setiap jalur memiliki cerita. Setiap matahari terbit menjadi kenangan.">
+        Every trail tells a story. Every sunrise becomes a memory.
+      </p>
+    </div>
 
-    <section class="why section" id="why-us">
-      <div class="why-photo" role="img" aria-label="Trekking team on Mount Rinjani"></div>
-      <div class="why-content"><p class="eyebrow light">THE LOCAL DIFFERENCE</p><h2>Good people.<br><em>Great mountains.</em></h2>
-        <p>Rinjani is more than a destination. It's part of our home. Our local team is here to help you experience the mountain with care, genuine hospitality and respect for the environment.</p>
-        <div class="why-points"><div><b>01</b><span><strong>Local knowledge</strong><small>Guides who know the trails, terrain and mountain conditions.</small></span></div><div><b>02</b><span><strong>Personal hospitality</strong><small>A friendly team focused on making your journey meaningful.</small></span></div><div><b>03</b><span><strong>Respect for Rinjani</strong><small>Travel responsibly and help care for this remarkable landscape.</small></span></div></div>
-        <a class="underlined-link light-link" href="#about">Get to know our team <span>↗</span></a>
-      </div>
-    </section>
+    <div class="gallery-grid">
+      <div class="gallery-item gallery-one" role="img" aria-label="Mount Rinjani mountain landscape"></div>
+      <div class="gallery-item gallery-two" role="img" aria-label="Segara Anak crater lake"></div>
+      <div class="gallery-item gallery-three" role="img" aria-label="Mount Rinjani sunrise"></div>
+    </div>
+  </section>
 
-    <section class="story section" id="about">
-      <div class="story-label"><p class="eyebrow">A LOCAL STORY</p><span>FROM LOMBOK, WITH HEART.</span></div>
-      <div class="story-content"><h2>Let the mountain<br>bring us <em>together.</em></h2><p class="lead">Behind every trek is a team of local people who make the journey possible. We share our home, our experience and our love for Rinjani with every guest who joins us.</p><p>Come as a traveller. Leave with memories, new perspectives and a deeper connection to Lombok.</p><a class="underlined-link" href="#contact">Say hello to our team <span>↗</span></a></div>
-    </section>
+  <!-- FAQ -->
 
-    <section class="faq section" id="faq">
-      <div><p class="eyebrow">BEFORE YOU GO</p><h2>Good to <em>know.</em></h2><p class="faq-intro">Have questions before your adventure? Here are a few helpful starting points.</p></div>
-      <div class="faq-list">
-        <details><summary>How difficult is Mount Rinjani trekking?<span>＋</span></summary><p>Rinjani trekking can be physically demanding, with steep, uneven and sometimes sandy terrain. Choose a route that matches your fitness and experience, and discuss any concerns with your guide before booking.</p></details>
-        <details><summary>When is the trekking season?<span>＋</span></summary><p>Mount Rinjani National Park has seasonal closures and changing conditions. Ask our team about current opening dates, weather and route availability before making travel plans.</p></details>
-        <details><summary>What should I bring?<span>＋</span></summary><p>Typical essentials include sturdy hiking footwear, warm layers, rain protection, a headlamp, personal medication and a refillable water bottle. We'll confirm a suitable packing list for your chosen trek.</p></details>
-        <details><summary>How do I book a trek?<span>＋</span></summary><p>Send us your preferred dates, group size and trekking route through WhatsApp. Our team can help you understand the available packages and next steps.</p></details>
-      </div>
-    </section>
+  <section class="faq section" id="faq">
+    <div>
+      <p class="eyebrow" data-en="BEFORE YOU GO" data-id="SEBELUM BERANGKAT">
+        BEFORE YOU GO
+      </p>
 
-    <section class="contact" id="contact">
-      <div class="contact-inner"><p class="eyebrow light">YOUR RINJANI STORY STARTS HERE</p><h2>Ready to take<br>the <em>first step?</em></h2><p>Tell us when you'd like to visit and what kind of adventure you're dreaming of. Our local team would love to hear from you.</p><a class="button button-light" href="https://wa.me/6285183919225?text=Hello%20L.A%20Rinjani%2C%20I'm%20interested%20in%20a%20Mount%20Rinjani%20trek." target="_blank" rel="noopener">Chat with our team <span>↗</span></a><small>Replace the WhatsApp link with your official business number before publishing.</small></div>
-    </section>
-  </main>
+      <h2 data-en="Good to know." data-id="Hal yang perlu diketahui.">
+        Good to <em>know.</em>
+      </h2>
 
-  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">LA</span><span class="brand-name">L.A <b>RINJANI</b><small>LOCAL TREKKING EXPERIENCE</small></span></a><p>Local people. Timeless mountain.</p><span>© <span id="year"></span> L.A Rinjani · Lombok, Indonesia</span></footer>
-  <script src="js/main.js"></script>
+      <p class="faq-intro" data-en="A few helpful answers before your Rinjani adventure begins." data-id="Beberapa informasi penting sebelum petualangan Rinjani Anda dimulai.">
+        A few helpful answers before your Rinjani adventure begins.
+      </p>
+    </div>
+
+    <div class="faq-list">
+      <details>
+        <summary>How difficult is Mount Rinjani trekking?<span>＋</span></summary>
+        <p>Rinjani trekking can be physically demanding, with steep, uneven and sometimes sandy terrain. Choose a route that matches your fitness and experience.</p>
+      </details>
+
+      <details>
+        <summary>When is the trekking season?<span>＋</span></summary>
+        <p>Mount Rinjani National Park has seasonal closures and changing conditions. Contact our team for current opening dates and availability.</p>
+      </details>
+
+      <details>
+        <summary>What should I bring?<span>＋</span></summary>
+        <p>Typical essentials include sturdy hiking footwear, warm layers, rain protection, a headlamp, personal medication and a refillable water bottle.</p>
+      </details>
+
+      <details>
+        <summary>How do I book a trek?<span>＋</span></summary>
+        <p>Choose your preferred trekking experience and contact our team. Our online booking system will also allow you to reserve your trek directly.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow light" data-en="YOUR RINJANI STORY STARTS HERE" data-id="KISAH RINJANI ANDA DIMULAI DI SINI">
+        YOUR RINJANI STORY STARTS HERE
+      </p>
+
+      <h2 data-en="Ready to take the first step?" data-id="Siap memulai langkah pertama?">
+        Ready to take<br>the <em>first step?</em>
+      </h2>
+
+      <p data-en="Tell us when you'd like to visit and what kind of adventure you're dreaming of. Our local team would love to hear from you." data-id="Ceritakan kapan Anda ingin berkunjung dan petualangan seperti apa yang Anda impikan. Tim lokal kami siap membantu Anda.">
+        Tell us when you'd like to visit and what kind of adventure you're dreaming of. Our local team would love to hear from you.
+      </p>
+
+      <a class="button button-light" href="https://api.whatsapp.com/send?phone=6285183919225" target="_blank" rel="noopener">
+        Chat with Our Team ↗
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <a class="brand footer-brand" href="#home">
+    <span class="brand-mark">LA</span>
+    <span class="brand-name">
+      L.A <b>RINJANI</b>
+      <small>LOCAL TREKKING EXPERIENCE</small>
+    </span>
+  </a>
+
+  <p>Local people. Timeless mountain.</p>
+
+  <span>© <span id="year"></span> L.A Rinjani · Lombok, Indonesia</span>
+</footer>
+
+<script src="js/main.js"></script>
+
 </body>
 </html>
